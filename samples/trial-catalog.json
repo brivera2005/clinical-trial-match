@@ -1,0 +1,26 @@
+[
+  {
+    "trial_id": "NCT-HEART-042",
+    "name": "SGLT2i in Heart Failure with Preserved EF",
+    "phase": "Phase III",
+    "condition": "Heart Failure (HFpEF)"
+  },
+  {
+    "trial_id": "NCT-ONCO-118",
+    "name": "PD-L1 Inhibitor in Advanced NSCLC",
+    "phase": "Phase II",
+    "condition": "Non-Small Cell Lung Cancer"
+  },
+  {
+    "trial_id": "NCT-DM-207",
+    "name": "GLP-1 RA Cardiovascular Outcomes in T2DM",
+    "phase": "Phase IV",
+    "condition": "Type 2 Diabetes Mellitus"
+  },
+  {
+    "trial_id": "NCT-RA-033",
+    "name": "JAK Inhibitor in Moderate Rheumatoid Arthritis",
+    "phase": "Phase III",
+    "condition": "Rheumatoid Arthritis"
+  }
+]

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8" />
+ <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+ <title>Clinical Trial Match</title>
+ <link rel="stylesheet" href="/static/styles.css" />
+ <link rel="preconnect" href="https://fonts.googleapis.com" />
+ <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet" />
+</head>
+<body>
+ <div class="app">
+ <header class="topbar">
+ <div class="brand">
+ <span class="brand-icon">◎</span>
+ <div>
+ <h1>Clinical Trial Match</h1>
+ <p class="subtitle">Explainable eligibility scoring · structured + narrative rules</p>
+ </div>
+ </div>
+ <div class="actions">
+ <button type="button" class="btn ghost" id="loadSample">Load sample patient</button>
+ <button type="button" class="btn primary" id="matchBtn">Run match</button>
+ </div>
+ </header>
+
+ <div class="layout">
+ <section class="panel patient-panel">
+ <h2>Synthetic patient profile</h2>
+ <div class="form-grid">
+ <label>Age <input type="number" id="age" min="0" max="120" value="68" /></label>
+ <label>Sex
+ <select id="sex">
+ <option value="female">Female</option>
+ <option value="male">Male</option>
+ <option value="other">Other</option>
+ </select>
+ </label>
+ <label>ECOG (0 - 4) <input type="number" id="ecog" min="0" max="4" value="1" /></label>
+ <label class="full">ICD-10 codes (comma-separated)
+ <input type="text" id="codes" value="I50.30, E11.65, I10" />
+ </label>
+ <label class="full">Medications (comma-separated)
+ <input type="text" id="meds" value="metformin, lisinopril, furosemide" />
+ </label>
+ <label>HbA1c % <input type="number" id="hba1c" step="0.1" value="8.2" /></label>
+ <label>eGFR <input type="number" id="egfr" value="52" /></label>
+ <label class="full">Clinical notes
+ <textarea id="notes" rows="5">68yo F with HFpEF (LVEF 55%), T2DM, established ASCVD. No brain metastases.</textarea>
+ </label>
+ </div>
+ </section>
+
+ <section class="results" id="results">
+ <p class="placeholder">Run match to see trial scores and criterion checklists.</p>
+ </section>
+ </div>
+
+ <footer class="footer">
+ <p><strong>Demo only</strong> - synthetic patients and simplified eligibility rules. Not for clinical trial enrollment decisions.</p>
+ </footer>
+ </div>
+ <script src="/static/app.js"></script>
+</body>
+</html>
